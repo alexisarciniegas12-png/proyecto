@@ -1,0 +1,181 @@
+/* Importa fuentes de Google Fonts para su uso en el estilo del documento */
+@import url('https://fonts.googleapis.com/css2?family=Merienda&family=Poppins:wght@400;500;600;700;800&family=Satisfy&display=swap');
+
+/*
+El siguiente bloque de comentarios muestra las fuentes que se pueden usar,
+incluyendo 'Poppins' como fuente sans-serif y 'Satisfy' como fuente cursiva.
+*/
+
+/* Establece el estilo para todos los elementos en la página */
+*{
+    margin: 0; /* Elimina el margen predeterminado de todos los elementos */
+    padding: 0; /* Elimina el relleno predeterminado de todos los elementos */
+    box-sizing: border-box; /* Cambia el modelo de caja para que el padding y el borde se incluyan en el ancho y alto totales */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    list-style: none; /* Elimina los estilos de lista de los elementos de lista */
+}
+
+/* Establece el estilo del cuerpo del documento */
+body{
+    font-family: 'Poppins', sans-serif; /* Aplica la fuente 'Poppins' al texto del cuerpo */
+    background-color: blanchedalmond; /* Establece el color de fondo del cuerpo */
+}
+
+/* Limita el ancho del contenedor principal y centra su contenido */
+.container{
+    max-width: 1200px; /* Establece un ancho máximo para el contenedor */
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+}
+
+/* Estilo para el encabezado de la página */
+.header{
+    display: flex; /* Utiliza Flexbox para alinear los elementos dentro del encabezado */
+    align-items: center; /* Alinea verticalmente los elementos en el centro */
+    min-height: 6vh; /* Establece una altura mínima del 6% de la altura de la ventana */
+    background-color: rgb(224, 191, 142); /* Establece el color de fondo del encabezado */
+}
+
+/* Estilo para el menú dentro del encabezado */
+.menu{
+    position: absolute; /* Posiciona el menú de forma absoluta dentro de su contenedor */
+    top: 0; /* Alinea el menú en la parte superior */
+    left: 0; /* Alinea el menú a la izquierda */
+    right: 0; /* Alinea el menú a la derecha */
+    display: flex; /* Utiliza Flexbox para alinear los elementos dentro del menú */
+    align-items: center; /* Alinea verticalmente los elementos en el centro */
+    justify-content: space-between; /* Espacia los elementos para que ocupen todo el ancho disponible */
+}
+
+/* Estilo para los elementos de la lista en el menú */
+.menu .navbar ul li{
+    position: relative; /* Posiciona el elemento de lista de forma relativa para posicionamiento interno */
+    float: left; /* Hace que los elementos de lista floten a la izquierda */
+    padding-bottom: 20px; /* Añade un relleno inferior de 20 píxeles */
+}
+
+/* Estilo para los enlaces dentro del menú */
+.menu .navbar ul li a{
+    font-size: 18px; /* Establece el tamaño de la fuente de los enlaces */
+    padding: 20px; /* Añade un relleno de 20 píxeles alrededor de los enlaces */
+    color: #030301; /* Establece el color del texto de los enlaces */
+    display: block; /* Hace que el enlace ocupe el ancho completo del elemento de lista */
+    font-weight: 600; /* Establece el grosor de la fuente en 600 (negrita) */
+}
+
+/* Estilo para los enlaces del menú cuando se pasan por encima */
+.menu .navbar ul li a:hover{
+    color: #ffffff; /* Cambia el color del texto a blanco al pasar el mouse por encima */
+}
+
+/* Oculta el menú inicialmente (puede ser usado para menús móviles) */
+#menu{
+    display: none; /* No muestra el elemento con ID 'menu' */
+}
+
+/* Estilo para el icono del menú (menú móvil) */
+.menu-icono{
+    width: 25px; /* Establece un ancho fijo para el icono del menú */
+}
+
+/* Estilo para la etiqueta del menú (menú móvil) */
+.menu label{
+    cursor: pointer; /* Cambia el cursor a un puntero al pasar sobre la etiqueta */
+    display: none; /* No muestra la etiqueta por defecto */
+}
+
+/* Estilo para el encabezado dentro de la sección de contenido */
+.header-txt h1{
+    font-family: 'Satisfy', cursive; /* Aplica la fuente 'Satisfy' al encabezado principal */
+    color: #030301; /* Establece el color del texto */
+    font-size: 70px; /* Establece el tamaño de la fuente */
+    line-height: 80px; /* Establece la altura de línea */
+    margin-bottom: 35px; /* Añade un margen inferior de 35 píxeles */
+}
+
+/* Estilo para el párrafo dentro del encabezado */
+.header-txt p{
+    font-size: 16px; /* Establece el tamaño de la fuente del párrafo */
+    color: #5B5B5A; /* Establece el color del texto del párrafo */
+    margin-bottom: 35PX; /* Añade un margen inferior de 35 píxeles */
+}
+
+/* Estilo para el primer botón */
+.btn-1{
+    display: inline-block; /* Hace que el botón se muestre como un bloque en línea */
+    padding: 13px 25px; /* Añade relleno interno al botón */
+    background-color:brown; /* Establece el color de fondo del botón */
+    color: #030301; /* Establece el color del texto del botón */
+    font-size: 16px; /* Establece el tamaño de la fuente del botón */
+    text-transform: capitalize; /* Capitaliza la primera letra de cada palabra */
+}
+
+/* Estilo para el botón al pasar el mouse por encima */
+.btn-1:hover{
+    background-color: bisque; /* Cambia el color de fondo al pasar el mouse por encima */
+}
+
+/* Estilo para el contenedor de contenido del encabezado */
+.header-content{
+    display: flex; /* Utiliza Flexbox para alinear los elementos en el contenedor */
+} 
+
+/* Estilo para la sección de texto dentro del encabezado */
+.header-txt{
+    width: 50%; /* Establece un ancho del 50% para la sección de texto */
+}
+
+/* Estilo para la sección de imagen dentro del encabezado */
+.header-img{
+    width: 50%; /* Establece un ancho del 50% para la sección de imagen */
+    text-align: right; /* Alinea el contenido a la derecha */
+}
+
+/* Estilo para las imágenes dentro de la sección de imagen del encabezado */
+.header-img img{
+    width: 500px; /* Establece un ancho fijo para las imágenes */
+}
+
+/* Estilo para la sección del menú principal */
+.menu-pan{
+    padding: 50px 0; /* Añade un relleno superior e inferior de 50 píxeles */
+    text-align: center; /* Centra el texto en la sección del menú */
+}
+
+/* Estilo para el encabezado de la sección del menú */
+.menu-pan h2{
+    font-size: 50px; /* Establece el tamaño de la fuente del encabezado */
+    color: #030301; /* Establece el color del texto */
+    font-family: 'Satisfy', cursive; /* Aplica la fuente 'Satisfy' al encabezado */
+    margin-bottom: 50px; /* Añade un margen inferior de 50 píxeles */
+}
+
+/* Estilo para el contenido del menú, utilizando un diseño de cuadrícula */
+.menu-content{
+    display: grid; /* Utiliza el sistema de cuadrícula para el diseño */
+    grid-template-columns: repeat(3,1fr); /* Crea tres columnas de igual ancho */
+    grid-gap: 35px; /* Añade un espacio de 35 píxeles entre los elementos de la cuadrícula */
+}
+
+/* Estilo para cada elemento del menú */
+.menu-1{
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.2); /* Añade una sombra sutil al elemento del menú */
+    border-radius: 25px; /* Redondea las esquinas del elemento del menú */
+}
+
+/* Estilo para las imágenes dentro del elemento del menú */
+.menu-1 img{
+    margin-top: 25px; /* Añade un margen superior de 25 píxeles */
+    margin-bottom: 10px; /* Añade un margen inferior de 10 píxeles */
+    width: 150px; /* Establece un ancho fijo para las imágenes del menú */
+    height: 150px; /* Establece una altura fija para las imágenes del menú */
+}
+
+/* Estilo para el encabezado dentro de cada elemento del menú */
+.menu-1 h3{
+    font-size: 40px; /* Establece el tamaño de la fuente del encabezado */
+    color: #030301; /* Establece el color del texto */
+    font-family: 'Satisfy', cursive; /* Aplica la fuente 'Satisfy' al encabezado */
+    margin-bottom: 15px; /* Añade un margen inferior de 15 píxeles */
+}
+
+/* Estilo para el párrafo dentro de cada elemento del menú */

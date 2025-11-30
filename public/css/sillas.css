@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda&family=Poppins:wght@400;500;600;700;800&family=Satisfy&display=swap'); /* Importa fuentes desde Google Fonts */
+
+
+*{
+    margin: 0; /* Elimina el margen por defecto de todos los elementos */
+    padding: 0; /* Elimina el padding por defecto de todos los elementos */
+    box-sizing: border-box; /* Incluye el padding y el borde en el ancho y alto total del elemento */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    list-style: none; /* Elimina los estilos de lista por defecto */
+}
+
+body{
+    font-family: 'Poppins', sans-serif; /* Establece 'Poppins' como la fuente para el cuerpo del documento */
+    background-color: blanchedalmond; /* Establece el color de fondo del cuerpo */
+}
+
+.container{
+    max-width: 3000px; /* Establece el ancho máximo del contenedor */
+    margin: 0 auto; /* Centra el contenedor horizontalmente */
+}
+
+.header{
+    display: flex; /* Utiliza flexbox para el diseño del encabezado */
+    align-items: center; /* Alinea verticalmente los elementos en el centro */
+    min-height: 6vh; /* Establece la altura mínima del encabezado */
+    background-color: burlywood; /* Establece el color de fondo del encabezado */
+}
+
+.menu{
+    position: absolute; /* Posiciona el menú de forma absoluta */
+    top: 0; /* Establece la posición superior del menú */
+    left: 0; /* Establece la posición izquierda del menú */
+    right: 0; /* Establece la posición derecha del menú */
+    display: flex; /* Utiliza flexbox para el diseño del menú */
+    align-items: center; /* Alinea verticalmente los elementos en el centro */
+    justify-content: space-between; /* Distribuye el espacio entre los elementos del menú */
+}
+
+.menu .navbar ul li{
+    position: relative; /* Posiciona el elemento de la lista de manera relativa */
+    float: left; /* Flota los elementos a la izquierda */
+    padding-bottom: 20px; /* Añade un padding inferior a los elementos de la lista */
+}
+
+.menu .navbar ul li a{
+    font-size: 18px; /* Establece el tamaño de fuente para los enlaces del menú */
+    padding: 20px; /* Añade padding alrededor de los enlaces del menú */
+    color: #030301; /* Establece el color de los enlaces del menú */
+    display: block; /* Hace que el enlace ocupe todo el espacio disponible */
+    font-weight: 600; /* Establece el grosor de la fuente de los enlaces del menú */
+}
+
+.menu .navbar ul li a:hover{
+    color: bisque; /* Cambia el color del enlace al pasar el cursor sobre él */
+}
+
+#menu{
+    display: none; /* Oculta el checkbox del menú (utilizado para el menú móvil) */
+}
+
+.menu-icono{
+    width: 25px; /* Establece el ancho del icono del menú */
+}
+
+.menu label{
+    cursor: pointer; /* Cambia el cursor al pasar sobre el icono del menú */
+    display: none; /* Oculta la etiqueta del menú */
+}
+
+.header-txt h1{
+    font-family: 'Satisfy', cursive; /* Establece 'Satisfy' como la fuente para el título principal */
+    color: #030301; /* Establece el color del título principal */
+    font-size: 70px; /* Establece el tamaño de fuente del título principal */
+    line-height: 80px; /* Establece la altura de línea del título principal */
+    margin-bottom: 35px; /* Añade un margen inferior al título principal */
+}
+
+.header-txt p{
+    font-size: 16px; /* Establece el tamaño de fuente para el párrafo del encabezado */
+    color: #5B5B5A; /* Establece el color del párrafo del encabezado */
+    margin-bottom: 35px; /* Añade un margen inferior al párrafo del encabezado */
+}
+
+.btn-1{
+    display: inline-block; /* Hace que el botón se comporte como un bloque en línea */
+    padding: 13px 25px; /* Añade padding al botón */
+    background-color: white; /* Establece el color de fondo del botón */
+    color: #030301; /* Establece el color del texto del botón */
+    font-size: 16px; /* Establece el tamaño de fuente del texto del botón */
+    text-transform: capitalize; /* Capitaliza la primera letra de cada palabra en el texto del botón */
+}
+
+.btn-1:hover{
+    background-color: beige; /* Cambia el color de fondo del botón al pasar el cursor sobre él */
+}
+
+.header-content{
+    display: flex; /* Utiliza flexbox para el diseño del contenido del encabezado */
+} 
+
+.header-txt{
+    width: 50%; /* Establece el ancho del contenedor de texto del encabezado */
+}
+
+.header-img{
+    width: 50%; /* Establece el ancho del contenedor de imagen del encabezado */
+    text-align: right; /* Alinea el contenido a la derecha */
+}
+
+.header-img img{
+    width: 500px; /* Establece el ancho de la imagen del encabezado */
+}
+
+.menu-pan{
+    padding: 50px 0; /* Añade padding superior e inferior al contenedor del menú */
+    text-align: center; /* Centra el texto dentro del contenedor del menú */
+}
+
+.menu-pan h2{
+    font-size: 50px; /* Establece el tamaño de fuente del título del menú */
+    color: #030301; /* Establece el color del título del menú */
+    font-family: 'Satisfy', cursive; /* Establece 'Satisfy' como la fuente para el título del menú */
+    margin-bottom: 50px; /* Añade un margen inferior al título del menú */
+}
+
+.menu-content{
+    display: grid; /* Utiliza un diseño de cuadrícula para los elementos del menú */
+    grid-template-columns: repeat(3,1fr); /* Establece tres columnas de igual ancho */
+    grid-gap: 35px; /* Añade espacio entre los elementos de la cuadrícula */
+}
+
+.menu-1{
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.2); /* Añade una sombra a los contenedores de productos */
+    border-radius: 25px; /* Establece bordes redondeados en los contenedores de productos */
+}
+
+.menu-1 img{
+    margin-top: 25px; /* Añade un margen superior a las imágenes de los productos */
+    margin-bottom: 10px; /* Añade un margen inferior a las imágenes de los productos */
+    width: 400px; /* Establece el ancho de las imágenes de los productos */
+    height: 200px; /* Establece la altura de las imágenes de los productos */
+}
+
+.menu-1 h3{
+    font-size: 40px; /* Establece el tamaño de fuente del título de cada producto */
+    color: #030301; /* Establece el color del título de cada producto */
+    font-family: 'Satisfy', cursive; /* Establece 'Satisfy' como la fuente para el título de cada producto */
+    margin-bottom: 15px; /* Añade un margen inferior al título de cada producto */
+}
+
+.menu-1 p{
+    font-size: 16px; /* Establece el tamaño de fuente para la descripción de cada producto */
+    color: #5B5B5A; /* Establece el color de la descripción de cada producto */
+    margin-bottom: 25px; /* Añade un margen inferior a la descripción de cada producto */
+}
+
+.menu-1 a{
+    margin-top: -15px; /* Ajusta la posición superior del enlace dentro del contenedor del producto */
+}
+
+.menu-txt{
+    padding: 25px; /* Añade padding al contenedor de texto del producto */
+}

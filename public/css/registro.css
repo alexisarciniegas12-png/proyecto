@@ -1,0 +1,50 @@
+.registro{
+    width: 500px;
+    display: flex;
+    background-color: rgb(101, 153, 202);
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    border-radius: 4px;
+    font-family: 'Times New Roman', Times, serif;
+    color:#131110;
+    text-align: left;
+    border-radius: 4px;
+    border: 2px solid powderblue;
+    box-shadow: 7px 13px 37px burlywood;
+  }
+  
+  .registro h4{
+    text-align: center;
+    font-size: 20px;
+  }
+  
+  .registro link{
+    margin:20px;
+  }
+  
+  .registro p{
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+  }
+  
+  .registro a{
+    color:white;
+    text-decoration: none;
+  }
+  
+  .registro a:hover{
+    color: white;
+    text-decoration: none;
+  }
+  
+  .controles{
+    text-align: left;
+    /*width: 100px*/
+    padding: 10px;
+    margin:10px;
+    border-radius: 4px;
+    border: 2px solid #131212
+  }
